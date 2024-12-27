@@ -18,7 +18,7 @@
 
 <br/>
 
-실제 데이터베이스를 사용하려면 추가적인 설정이 필요하며, 관련 내용은 Configuration 문서를 참고하세요. 다음 명령어를 실행하면 설정된 프로파일에 따라 더미 데이터가 삽입됩니다:
+실제 데이터베이스를 사용하려면 추가적인 설정이 필요하며, 관련 내용은 [Configuration](https://github.com/Devgather/TIARY-DummyData/wiki/Configuration) 문서를 참고하세요. 다음 명령어를 실행하면 설정된 프로파일에 따라 더미 데이터가 삽입됩니다:
 
 ``` sh
 ./gradlew bootRun --args='--spring.profiles.active=development'
