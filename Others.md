@@ -331,5 +331,5 @@ Random Iterator를 사용하는 도메인에 위와 같은 전략을 적용한 �
 를 달성했습니다.
 
 <div align="center">
-    <img src="https://github.com/user-attachments/assets/f0b80888-f2a3-4679-a054-3fe90c0eb167"/>
+    <img src="https://github.com/user-attachments/assets/3e70d98b-cdf1-4c98-8edc-d2dd65dbc6e8" width="800"/>
 </div>
