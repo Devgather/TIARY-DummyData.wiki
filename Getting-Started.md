@@ -24,6 +24,8 @@
 ./gradlew bootRun --args='--spring.profiles.active=development'
 ```
 
+<br/>
+
 # 빌드
 
 다음 명령어를 실행하면 jar 파일이 빌드 되며, 결과물은 `build/libs` 디렉터리에 생성됩니다:
