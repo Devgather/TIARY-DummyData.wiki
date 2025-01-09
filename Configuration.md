@@ -5,6 +5,8 @@
 > [!IMPORTANT]
 > TIARY-DummyData는 MySQL 데이터베이스에 최적화되어 있습니다. 다른 데이터베이스를 사용하려면 테이블 구조, 데이터베이스 드라이버, [application-development.yml](https://github.com/Devgather/TIARY-DummyData/blob/main/src/main/resources/application-development.yml) 파일을 수정해야 합니다.
 
+<br/>
+
 # 환경 변수
 
 실제 데이터베이스를 사용하려면 다음과 같은 환경 변수를 설정해 주어야 합니다.
@@ -16,6 +18,8 @@
 | SPRING_DATASOURCE_URL_DATABASE | 데이터베이스 이름 |
 | SPRING_DATASOURCE_USERNAME | 데이터베이스 사용자명 |
 | SPRING_DATASOURCE_PASSWORD | 데이터베이스 비밀번호 |
+
+<br/>
 
 # 더미 데이터 생성기
 
